@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Discover | Violetune</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="website">
+
+<header>
+<h1>VIOLETUNE ♫</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About us</a>
+<a href="genres.html">Music Genres</a>
+<a href="artists.html">Artists</a>
+<a href="playlists.html">Playlists</a>
+<a href="discover.html">Discover</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main class="discover-page">
+
+<h2>Discover New Music</h2>
+<p>Choose a music genre and discover popular songs!</p>
+
+<div class="discover-container">
+
+<!-- POP -->
+<div class="discover-card">
+<img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=500" alt="Pop Music">
+<h3>Pop Music</h3>
+<p>Enjoy catchy songs and popular hits.</p>
+<button onclick="toggleSongs('popSongs', this)">Show Songs ↓</button>
+<div class="song-list" id="popSongs" hidden>
+<a href="https://open.spotify.com/search/Anti-Hero%20Taylor%20Swift" target="_blank">1. Anti-Hero - Taylor Swift</a>
+<a href="https://open.spotify.com/search/Die%20With%20A%20Smile" target="_blank">2. Die With A Smile - Bruno Mars & Lady Gaga</a>
+<a href="https://open.spotify.com/search/We%20Can%27t%20Be%20Friends%20Ariana%20Grande" target="_blank">3. We Can't Be Friends - Ariana Grande</a>
+</div>
+</div>
+
+<!-- ROCK -->
+<div class="discover-card">
+<img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=500" alt="Rock Music">
+<h3>Rock Music</h3>
+<p>Experience powerful sounds and guitar beats.</p>
+<button onclick="toggleSongs('rockSongs', this)">Show Songs ↓</button>
+<div class="song-list" id="rockSongs" hidden>
+<a href="https://open.spotify.com/search/Bohemian%20Rhapsody%20Queen" target="_blank">1. Bohemian Rhapsody - Queen</a>
+<a href="https://open.spotify.com/search/Smells%20Like%20Teen%20Spirit" target="_blank">2. Smells Like Teen Spirit - Nirvana</a>
+<a href="https://open.spotify.com/search/Bring%20Me%20To%20Life%20Evanescence" target="_blank">3. Bring Me to Life - Evanescence</a>
+</div>
+</div>
+
+<!-- JAZZ -->
+<div class="discover-card">
+<img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=500" alt="Jazz Music">
+<h3>Jazz Music</h3>
+<p>Relax with smooth melodies and rhythms.</p>
+<button onclick="toggleSongs('jazzSongs', this)">Show Songs ↓</button>
+<div class="song-list" id="jazzSongs" hidden>
+<a href="https://open.spotify.com/search/Fly%20Me%20To%20The%20Moon%20Frank%20Sinatra" target="_blank">1. Fly Me to the Moon - Frank Sinatra</a>
+<a href="https://open.spotify.com/search/What%20A%20Wonderful%20World" target="_blank">2. What a Wonderful World - Louis Armstrong</a>
+<a href="https://open.spotify.com/search/Feeling%20Good%20Nina%20Simone" target="_blank">3. Feeling Good - Nina Simone</a>
+</div>
+</div>
+
+<!-- CLASSICAL -->
+<div class="discover-card">
+<img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=500" alt="Classical Music">
+<h3>Classical Music</h3>
+<p>Appreciate beautiful instrumental music.</p>
+<button onclick="toggleSongs('classicalSongs', this)">Show Songs ↓</button>
+<div class="song-list" id="classicalSongs" hidden>
+<a href="https://open.spotify.com/search/Canon%20in%20D%20Pachelbel" target="_blank">1. Canon in D - Pachelbel</a>
+<a href="https://open.spotify.com/search/Moonlight%20Sonata%20Beethoven" target="_blank">2. Moonlight Sonata - Beethoven</a>
+<a href="https://open.spotify.com/search/Clair%20de%20Lune%20Debussy" target="_blank">3. Clair de Lune - Debussy</a>
+</div>
+</div>
+
+<!-- HIP-HOP -->
+<div class="discover-card">
+<img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=500" alt="Hip-Hop Music">
+<h3>Hip-Hop Music</h3>
+<p>Explore creative lyrics and strong beats.</p>
+<button onclick="toggleSongs('hiphopSongs', this)">Show Songs ↓</button>
+<div class="song-list" id="hiphopSongs" hidden>
+<a href="https://open.spotify.com/search/God%27s%20Plan%20Drake" target="_blank">1. God's Plan - Drake</a>
+<a href="https://open.spotify.com/search/HUMBLE%20Kendrick%20Lamar" target="_blank">2. HUMBLE. - Kendrick Lamar</a>
+<a href="https://open.spotify.com/search/See%20You%20Again%20Wiz%20Khalifa" target="_blank">3. See You Again - Wiz Khalifa</a>
+</div>
+</div>
+
+<!-- EDM -->
+<div class="discover-card">
+<img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500" alt="EDM Music">
+<h3>EDM Music</h3>
+<p>Enjoy electronic sounds and dance music.</p>
+<button onclick="toggleSongs('edmSongs', this)">Show Songs ↓</button>
+<div class="song-list" id="edmSongs" hidden>
+<a href="https://open.spotify.com/search/Faded%20Alan%20Walker" target="_blank">1. Faded - Alan Walker</a>
+<a href="https://open.spotify.com/search/Titanium%20David%20Guetta" target="_blank">2. Titanium - David Guetta</a>
+<a href="https://open.spotify.com/search/Animals%20Martin%20Garrix" target="_blank">3. Animals - Martin Garrix</a>
+</div>
+</div>
+
+<!-- R&B -->
+<div class="discover-card">
+<img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=500" alt="R&B Music">
+<h3>R&B Music</h3>
+<p>Discover soulful vocals and smooth beats.</p>
+<button onclick="toggleSongs('rnbSongs', this)">Show Songs ↓</button>
+<div class="song-list" id="rnbSongs" hidden>
+<a href="https://open.spotify.com/search/Blinding%20Lights%20The%20Weeknd" target="_blank">1. Blinding Lights - The Weeknd</a>
+<a href="https://open.spotify.com/search/Adorn%20Miguel" target="_blank">2. Adorn - Miguel</a>
+<a href="https://open.spotify.com/search/No%20One%20Alicia%20Keys" target="_blank">3. No One - Alicia Keys</a>
+</div>
+</div>
+
+<!-- INDIE -->
+<div class="discover-card">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500" alt="Indie Music">
+<h3>Indie Music</h3>
+<p>Find unique sounds and independent artists.</p>
+<button onclick="toggleSongs('indieSongs', this)">Show Songs ↓</button>
+<div class="song-list" id="indieSongs" hidden>
+<a href="https://open.spotify.com/search/Space%20Song%20Beach%20House" target="_blank">1. Space Song - Beach House</a>
+<a href="https://open.spotify.com/search/Sweater%20Weather%20The%20Neighbourhood" target="_blank">2. Sweater Weather - The Neighbourhood</a>
+<a href="https://open.spotify.com/search/Chamber%20Of%20Reflection%20Mac%20DeMarco" target="_blank">3. Chamber of Reflection - Mac DeMarco</a>
+</div>
+</div>
+
+<!-- K-POP -->
+<div class="discover-card">
+<img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500" alt="K-Pop Music">
+<h3>K-Pop Music</h3>
+<p>Explore Korean pop hits and exciting performances.</p>
+<button onclick="toggleSongs('kpopSongs', this)">Show Songs ↓</button>
+<div class="song-list" id="kpopSongs" hidden>
+<a href="https://open.spotify.com/search/Dynamite%20BTS" target="_blank">1. Dynamite - BTS</a>
+<a href="https://open.spotify.com/search/How%20You%20Like%20That%20BLACKPINK" target="_blank">2. How You Like That - BLACKPINK</a>
+<a href="https://open.spotify.com/search/Super%20Shy%20NewJeans" target="_blank">3. Super Shy - NewJeans</a>
+</div>
+</div>
+
+</div>
+
+<a href="genres.html" class="discover-button">
+Explore All Genres →
+</a>
+
+</main>
+</div>
+
+<script>
+function toggleSongs(id, button) {
+const songList = document.getElementById(id);
+
+if (songList.hidden) {
+songList.hidden = false;
+button.textContent = "Hide Songs ↑";
+} else {
+songList.hidden = true;
+button.textContent = "Show Songs ↓";
+}
+}
+</script>
+
+</body>
